@@ -1,0 +1,23 @@
+# PointCloud Studio — Requirements
+# Install with: pip install -r requirements.txt
+
+# Core
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+numpy>=1.24.0
+requests>=2.31.0
+
+# PyQt6
+PyQt6>=6.6.0
+PyQt6-Qt6>=6.6.0
+PyQt6-sip>=13.6.0
+
+# OpenGL (for hardware acceleration)
+PyOpenGL>=3.1.7
+PyOpenGL-accelerate>=3.1.7
+
+# LAS/LAZ support
+laspy[lazrs]>=2.5.0
+
+# Optional
+scipy>=1.11.0
